@@ -1,0 +1,35 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "C/C++: Build Shapes",
+            "command": "C:/mingw-seh-13.1/mingw64/bin/g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-std=c++23",
+                "src/main.cpp",
+                "-I.",
+                "src/entity/*.cpp",
+                "src/parser/*.cpp",
+                "-Iinclude/entity",
+                "-Iinclude/factory",
+                "-Iinclude/parser",
+                "-Iinclude",
+                "-o",
+                "main.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "Task: build full project using g++"
+        }
+    ]
+}
