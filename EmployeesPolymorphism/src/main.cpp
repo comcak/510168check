@@ -47,6 +47,7 @@ int main()
             continue;
         }
 
+        /*
         shared_ptr<Employee> parsed = parser->parse(data);
         shared_ptr<Employee> employee = dynamic_pointer_cast<Employee>(parsed);
         if (!employee) {
@@ -54,6 +55,15 @@ int main()
             continue;
         }
         employees.push_back(employee);
+        */
+    
+        shared_ptr<Employee> parsed = parser->parse(data);
+        //shared_ptr<Employee> employee = dynamic_pointer_cast<Employee>(parsed);
+        if (!parsed) {
+            cerr << "Parsing failed or invalid employee type." << endl;
+            continue;
+        }
+        employees.push_back(parsed);
     }
 
     IntegerToCurrencyConverter converter;
